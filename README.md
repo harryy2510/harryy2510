@@ -1,7 +1,7 @@
 <h1 align="center">Hariom Sharma</h1>
 
 <p align="center">
-  <strong>Technical Lead - frontend-heavy full stack, production SaaS, and AI-assisted engineering</strong>
+  <strong>AI Engineer | Production Agents, MCP & LLM Features | Claude Certified Architect</strong>
 </p>
 
 <p align="center">
@@ -12,14 +12,14 @@
 
 ---
 
-I build production systems from messy product ideas. Over the last decade I have shipped SaaS platforms, mobile apps, realtime products, payment systems, analytics pipelines, and internal tooling across companies like **GrowthDay**, **Appointy**, **Google**, and **Telefonica**.
+I build AI agents and LLM features that run inside real products, on top of 11 years of shipping SaaS platforms, mobile apps and payment systems for startups.
 
-At **GrowthDay**, I built most of the Next.js/React/TypeScript platform from scratch and helped scale it from **10K to 400K+ users** while leading **15+ engineers**. Earlier at **Appointy**, I worked on a **1M+ user scheduling SaaS**, including React scheduling products for Google and Telefonica.
+Right now I'm the founding engineer at **My Trainer Connect**, a marketplace for personal trainers and their clients, where I built **Max AI**, an AI coach that works in the app and over SMS. I also build an internal media management tool for **Diray Media**.
 
-These days I spend a lot of time turning AI-assisted development into a real engineering workflow: repo rules, reusable skills, specialist agents, type checks, tests, and guardrails instead of one giant prompt.
+Before that I was Technical Lead at **GrowthDay**. I built most of the Next.js/React/TypeScript platform from scratch and helped scale it from **10K to 500K+ users** while leading **15+ engineers**. Earlier, at **Appointy**, I worked on a **1M+ user scheduling SaaS**, including scheduling products for Google and Telefónica.
 
 <p align="center">
-  <strong>10+ years shipping</strong> · <strong>400K+ user platform scaled</strong> · <strong>1M+ user scheduling SaaS</strong> · <strong>15+ engineers led</strong>
+  <strong>11 years shipping</strong> · <strong>500K+ user platform scaled</strong> · <strong>1M+ user scheduling SaaS</strong> · <strong>15+ engineers led</strong>
 </p>
 
 ---
@@ -29,21 +29,27 @@ These days I spend a lot of time turning AI-assisted development into a real eng
 
 **Systems I've Built**
 
-- [**GrowthDay**](https://www.growthday.com) - scaled a Next.js/React platform from 10K to 400K+ users
+- [**My Trainer Connect**](https://mytrainerconnect.com) - trainer-client marketplace and Max AI, a coach in the app and over SMS
+- **Diray Media** - internal media management tool
+- [**GrowthDay**](https://www.growthday.com) - scaled a Next.js/React platform from 10K to 500K+ users
 - [**Appointy**](https://www.appointy.com) - helped build a 1M+ user scheduling SaaS on React
 - [**Google**](https://www.google.com) - shipped scheduling products through Appointy for fitness, spa, restaurant, and massage bookings
-- [**Telefonica**](https://www.telefonica.com) - shipped room conference scheduling through Appointy
+- [**Telefónica**](https://www.telefonica.com) - shipped appointment and room booking through Appointy
+
+**Also building**
+
+- [**Dexby.ai**](https://dexby.ai) - tools and sign-in for AI agents
+- **Five Star Solutions** - AI operators that businesses run in Slack, Teams, iMessage, and Telegram
+- [**OpenSymphony**](https://opensymphony.io) - work hub for people running many projects
 
 </td><td width="50%" valign="top">
 
 **Open Source**
 
-- [**dotagent**](https://github.com/harryy2510/dotagent) - skills, agents, commands, and rules for AI coding agents
-- [**agent-toolkit**](https://github.com/harryy2510/agent-toolkit) - CLI for repo intelligence, checks, setup, and plugin distribution
-- [**web-smith**](https://github.com/harryy2510/web-smith) - design-to-code tooling for Lighthouse-100 Astro sites
-- [**vibe-pilot**](https://github.com/harryy2510/vibe-pilot) - kanban autopilot for AI coding agents
-- [**OpenSymphony**](https://github.com/harryy2510/opensymphony) - WIP desktop control plane for GitHub/Linear-driven agent workflows
 - [**geocoded**](https://github.com/harryy2510/geocoded) - Cloudflare Workers REST API for countries, states, cities, and IP geolocation
+- [**dotagent**](https://github.com/harryy2510/dotagent) - skills, agents, commands, and rules for AI coding agents
+- [**react-file-browser**](https://github.com/harryy2510/react-file-browser) - storage-agnostic React file manager for S3, R2, Supabase, or your own backend
+- [**web-smith**](https://github.com/harryy2510/web-smith) - design-to-code tooling for Lighthouse-100 Astro sites
 
 </td></tr>
 </table>
