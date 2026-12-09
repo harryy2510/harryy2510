@@ -47,9 +47,8 @@ Before that I was Technical Lead at **GrowthDay**. I built most of the Next.js/R
 **Open Source**
 
 - [**geocoded**](https://github.com/harryy2510/geocoded) - Cloudflare Workers REST API for countries, states, cities, and IP geolocation
-- [**dotagent**](https://github.com/harryy2510/dotagent) - skills, agents, commands, and rules for AI coding agents
+- [**dotagent**](https://dotagent.dev) - 22 skills and shared rules for Claude Code, Codex, Cursor, and other coding agents, synced by AgentSync
 - [**react-file-browser**](https://github.com/harryy2510/react-file-browser) - storage-agnostic React file manager for S3, R2, Supabase, or your own backend
-- [**web-smith**](https://github.com/harryy2510/web-smith) - design-to-code tooling for Lighthouse-100 Astro sites
 
 </td></tr>
 </table>
